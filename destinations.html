@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Explore Arba Minch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="icon/favicon (7).ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased text-white bg-gray-900 overflow-x-hidden">
+
+    <header id="mainHeader" class="sticky top-0 z-40 w-full">
+        <nav id="mainNav" class="bg-arba-blue/80 backdrop-blur-md text-white shadow-md border-b border-white/15">
+            <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 py-3 flex flex-col lg:flex-row items-center justify-between gap-2 lg:gap-8">
+                <a href="index.html" style="display:flex; flex-direction:row; align-items:center; gap:12px; text-decoration:none; color:#fff;">
+                    <img src="icon/logo-2.svg" alt="Arba Minch Tourism logo" style="width:52px; height:52px; flex-shrink:0; object-fit:contain;">
+                            <span style="display:flex; flex-direction:column; line-height:1.15; text-align:left;">
+                            <span style="font-size:1.5rem; font-weight:700;">Arba Minch</span>
+                            <span style="font-size:0.875rem; font-weight:400; opacity:.95;">Tourism Department</span>
+                    </span>
+                </a>
+                <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-xs font-semibold tracking-wider uppercase">
+                    <a href="index.html" id="nav-home" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1 ">HOME</a>
+                    <a href="destinations.html" id="nav-destinations" class="hover:text-gray-100 transition-opacity border-b-2 border-white py-1 ">DESTINATIONS</a>
+                    <a href="culture.html" id="nav-culture" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1 ">CULTURE</a>
+                    <a href="experience.html" id="nav-experience" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1">EXPERIENCE</a>
+                    <a href="about.html" id="nav-about" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1 ">ABOUT US</a>
+                </div>
+            </div>
+            <div class="lg:hidden border-t border-white/20 px-4 py-2 flex flex-wrap justify-center gap-x-4 gap-y-1 text-[11px] font-medium"><a href="experiences.html" class="hover:underline">All Experiences</a></div>
+        </nav>
+    </header>
+
+    <div class="bg-white text-gray-900 min-h-screen">
+        <!-- Page Sub-Banner -->
+          <section class="relative overflow-hidden bg-gray-900 text-white">
+            <div class="absolute inset-0 grid grid-cols-2 md:grid-cols-4 opacity-55">
+                <img src="/images/town.jpg" alt="Gamo traditional warriors and attire" class="w-full h-full object-cover">
+                <img src="/images/2town.jpg" alt="Woven Gamo garments and elders" class="w-full h-full object-cover">
+                <img src="/images/3town.jpg" alt="Festival procession in Arba Minch" class="w-full h-full object-cover">
+                <img src="/images/4town.jpg" alt="Woven Gamo garments and elders" class="w-full h-full object-cover">
+                <img src="/images/5town.jpg" alt="Festival procession in Arba Minch" class="w-full h-full object-cover">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-r from-black/75 via-black/55 to-black/65"></div>
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 py-16 sm:py-24">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-serif font-normal tracking-tight text-white mb-4">
+                    Discover Our Destinations
+                </h1>
+                <p class="text-xs sm:text-sm font-mono uppercase tracking-[0.18em] text-white/90 max-w-2xl leading-relaxed">
+                    EXPLORE NATURAL WONDERS, AND BEAUTIFUL DESTINATIONS OF ARBA MINCH.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Detailed Destinations List (Zig-Zag: Right, Left, Right, Left...) -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 py-14 space-y-12">
+            <!-- 1. Lake Chamo (Image Right, Text Left) -->
+            <section id="dest-lake-chamo" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-b border-gray-100 pb-12">
+                <div class="lg:col-span-5 lg:order-2 h-64 rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="/images/22lakechamo.jpg"
+                    alt="Lake Chamo"
+                class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-7 lg:order-1 space-y-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-arba-blue">Lakes &amp; Wildlife</span>
+                    <h2 class="text-2xl font-bold text-gray-900">Lake Chamo</h2>
+                    <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                        Located south of Arba Minch within Nechisar National Park, Lake Chamo is renowned for boat safaris along its "Crocodile Market" shores, hippopotamus pods, African fish eagles, and pelicans framed by the Gamo highlands.
+                    </p>
+                </div>
+            </section>
+
+            <!-- 2. Lake Abaya (Image Left, Text Right) -->
+            <section id="dest-lake-abaya" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-b border-gray-100 pb-12">
+                <div class="lg:col-span-5 lg:order-1 h-64 rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="/images/lake-abaya-attributed3.jpg"
+                        alt="Lake Abaya"
+                        class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-7 lg:order-2 space-y-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-arba-blue">Rift Valley Lakes</span>
+                    <h2 class="text-2xl font-bold text-gray-900">Lake Abaya</h2>
+                    <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                        The largest of the Ethiopian Rift Valley lakes, Lake Abaya is famed for its warm, reddish-toned waters tinted by suspended mineral sediment, dramatic shoreline cliffs, and scenic views from the highlands above Arba Minch.
+                    </p>
+                </div>
+            </section>
+
+            <!-- 3. Dorze Village (Image Right, Text Left) -->
+            <section id="dest-dorze-village" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-b border-gray-100 pb-12">
+                <div class="lg:col-span-5 lg:order-2 h-64 rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="/images/dorze-village.jpg"
+                         alt="Dorze Village"
+                         class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-7 lg:order-1 space-y-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-arba-blue">Cultural Heritage</span>
+                    <h2 class="text-2xl font-bold text-gray-900">Dorze Village</h2>
+                    <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                        Perched high in the Guge Mountains above Arba Minch, Dorze Village is celebrated for tall beehive-shaped bamboo dwellings, intricate cotton hand-weaving, traditional music and dance, and kocho prepared from false banana (enset).
+                    </p>
+                </div>
+            </section>
+
+            <!-- 4. Nechisar National Park (Image Left, Text Right) -->
+            <section id="dest-nechisar-park" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-b border-gray-100 pb-12">
+                <div class="lg:col-span-5 lg:order-1 h-64 rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="/images/Nech-Sar-National-Park.jpg"
+                         alt="Nechisar National Park"
+                         class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-7 lg:order-2 space-y-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-arba-blue">National Park</span>
+                    <h2 class="text-2xl font-bold text-gray-900">Nechisar National Park</h2>
+                    <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                        Spanning open savannah grasslands, acacia woodland, groundwater forest, and the shores of Lakes Abaya and Chamo, Nechisar National Park protects Burchell's zebras, Swayne's hartebeest, greater kudus, and rich birdlife.
+                    </p>
+                </div>
+            </section>
+
+            <!-- 5. Forty Springs (Image Right, Text Left) -->
+            <section id="dest-forty-springs" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-b border-gray-100 pb-12">
+                <div class="lg:col-span-5 lg:order-2 h-64 rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="/images/forty-springs.jpg"
+                         alt="Forty Springs"
+                         class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-7 lg:order-1 space-y-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-arba-blue">Natural Springs</span>
+                    <h2 class="text-2xl font-bold text-gray-900">Forty Springs</h2>
+                    <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                        Giving Arba Minch its name ("Forty Springs"), this shaded forest sanctuary features dozens of clear thermal and mineral springs feeding lush riverine vegetation and bird habitats.
+                    </p>
+                </div>
+            </section>
+
+            <!-- 6. Omo Valley Tours (Image Left, Text Right) -->
+            <section id="dest-omo-valley" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-b border-gray-100 pb-12">
+                <div class="lg:col-span-5 lg:order-1 h-64 rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="/images/omo-valley.jpg"
+                         alt="Omo Valley Tours"
+                         class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-7 lg:order-2 space-y-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-arba-blue">Regional Expeditions</span>
+                    <h2 class="text-2xl font-bold text-gray-900">Omo Valley Tours</h2>
+                    <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                        Arba Minch serves as a major gateway for overland journeys into Konso and the Lower Omo Valley, connecting travelers with weekly markets, terraced landscapes, and diverse cultural traditions.
+                    </p>
+                </div>
+            </section>
+
+            <!-- 7. God's Bridge (Image Right, Text Left) -->
+            <section id="dest-gods-bridge" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-b border-gray-100 pb-12">
+                <div class="lg:col-span-5 lg:order-2 h-64 rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="/images/Yegzer-dildiy.jpg"
+                         alt="God's Bridge"
+                         class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-7 lg:order-1 space-y-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-arba-blue">Scenic Landmark</span>
+                    <h2 class="text-2xl font-bold text-gray-900">God’s Bridge (Yegzer Dildy)</h2>
+                    <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                        This elevated natural isthmus connects the highlands above Arba Minch and offers sweeping views where Lake Abaya and Lake Chamo meet across the Rift Valley floor.
+                    </p>
+                </div>
+            </section>
+
+            <!-- 8. Crocodile Ranch (Image Left, Text Right) -->
+            <section id="dest-crocodile-ranch" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-5 lg:order-1 h-64 rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="/images/arbaminch-crocodile-ranch2.png"
+                         alt="Crocodile Ranch"
+                         class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-7 lg:order-2 space-y-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-arba-blue">Wildlife Conservation</span>
+                    <h2 class="text-2xl font-bold text-gray-900">Crocodile Ranch</h2>
+                    <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                        Situated near Lake Abaya outside Arba Minch, the Crocodile Ranch allows visitors to see Nile crocodiles of varying ages in breeding and conservation enclosures alongside guided commentary.
+                    </p>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <footer id="footer" class="bg-gamo-dark { background-color: #14532d; }">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 pt-16 pb-12">
+            <!-- Top Footer Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-14 border-b border-white/10">
+                <!-- Column 1: Brand & Contact Info -->
+                <div class="lg:col-span-4 space-y-5">
+                    <a href="index.html" class="inline-block">
+                        <span class="text-xl font-bold tracking-tight text-white">Explore Arba Minch</span>
+                    </a>
+
+                    <ul class="space-y-3 text-sm text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <span>Arba Minch, Ethiopia</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            
+                            <span>+251 46 881 0123</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            
+                            <span>info@gamotourism.gov.et</span>
+                        </li>
+                    </ul>
+                </div>
+                 <!-- Column 2: Quick Links -->
+                <div class="lg:col-span-2 space-y-4">
+                    <h3 class="text-base font-bold text-white">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-300">
+                        <li><a href="index.html" class="hover:text-gamo transition-colors">Home</a></li>
+                        <li><a href="destinations.html" class="hover:text-gamo transition-colors">Destinations</a></li>
+                        <li><a href="culture.html" class="hover:text-gamo transition-colors">Culture</a></li>
+                        <li><a href="experience.html" class="hover:text-gamo transition-colors">Experience</a></li>
+                        <li><a href="about.html" class="hover:text-gamo transition-colors">About </a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Explore -->
+                <div class="lg:col-span-2 space-y-4">
+                    <h3 class="text-base font-bold text-white">Explore</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-300">
+                        <li><a href="destinations.html#dest-lake-chamo" class="hover:text-gamo transition-colors">Lake Chamo</a></li>
+                        <li><a href="destinations.html#dest-lake-abaya" class="hover:text-gamo transition-colors">Lake Abaya</a></li>
+                        <li><a href="destinations.html#dest-dorze-village" class="hover:text-gamo transition-colors">Dorze Village</a></li>
+                        <li><a href="destinations.html#dest-nechisar-park" class="hover:text-gamo transition-colors">Nechisar National Park</a></li>
+                    </ul>
+                </div>
+
+
+            
+                
+            </div>
+
+            <!-- Bottom Copyright Bar -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+                <p>© 2026 Explore Arba Minch. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a  class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a  class="hover:text-white transition-colors">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

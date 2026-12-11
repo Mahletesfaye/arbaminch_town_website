@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accommodations | Gamo Zone Tourism Department</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased text-white bg-gray-900 overflow-x-hidden">
+
+    <header id="mainHeader" class="sticky top-0 z-40 w-full">
+        <nav id="mainNav" class="bg-arba-blue/80 backdrop-blur-md text-white shadow-md border-b border-white/15">
+            <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 py-3 flex flex-col lg:flex-row items-center justify-between gap-2 lg:gap-8">
+                <a href="index.html" class="flex flex-col leading-tight text-center lg:text-left">
+                    <span class="text-xl sm:text-2xl font-bold tracking-tight">Arba Minch</span>
+                    <span class="text-xs sm:text-sm font-normal text-white/95">Tourism Department</span>
+                </a>
+                <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-xs font-semibold tracking-wider uppercase">
+                    <a href="index.html" id="nav-home" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1 ">HOME</a>
+                    <a href="destinations.html" id="nav-destinations" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1 ">DESTINATIONS</a>
+                    <a href="culture.html" id="nav-culture" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1 ">CULTURE</a>
+                    <a href="events.html" id="nav-events" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1 ">EVENTS</a>
+                    <a href="accommodations.html" id="nav-accommodations-small" class="lg:hidden hover:text-gray-100 border-b-2 border-white py-1">ACCOMMODATIONS</a>
+                    <div class="relative group hidden lg:block">
+                        <a href="accommodations.html" id="nav-accommodations" class="flex items-center gap-1.5 hover:text-gray-100 py-1 border-b-2 border-white"><span>ACCOMMODATIONS</span><i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i></a>
+                        <div class="absolute left-0 mt-2 w-52 bg-white text-gray-800 rounded-md shadow-lg py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 normal-case font-medium"><a href="accommodations.html" class="block px-4 py-2 text-xs hover:bg-gray-100 hover:text-arba-blue font-semibold">All Accommodations</a><div class="my-1 border-t border-gray-100"></div><a href="hotels.html" class="block px-4 py-2 text-xs hover:bg-gray-100 hover:text-arba-blue ">Hotels</a><a href="lodges.html" class="block px-4 py-2 text-xs hover:bg-gray-100 hover:text-arba-blue ">Lodges</a><a href="resorts.html" class="block px-4 py-2 text-xs hover:bg-gray-100 hover:text-arba-blue ">Resorts</a><a href="guesthouses.html" class="block px-4 py-2 text-xs hover:bg-gray-100 hover:text-arba-blue ">Guesthouses</a></div>
+                    </div>
+                    <a href="about.html" id="nav-about" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1 ">ABOUT US</a>
+                </div>
+            </div>
+            <div class="lg:hidden border-t border-white/20 px-4 py-2 flex flex-wrap justify-center gap-x-4 gap-y-1 text-[11px] font-medium"><a href="accommodations.html" class="hover:underline">All Accommodations</a><a href="hotels.html" class="hover:underline">Hotels</a><a href="lodges.html" class="hover:underline">Lodges</a><a href="resorts.html" class="hover:underline">Resorts</a><a href="guesthouses.html" class="hover:underline">Guesthouses</a></div>
+        </nav>
+    </header>
+
+    
+    <!-- ========== ACCOMMODATIONS LIST: ALL ========== -->
+    <div class="bg-white text-gray-900 min-h-screen">
+        <div class="bg-gray-50 border-b border-gray-200 py-10 sm:py-14">
+            <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16">
+                <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-arba-blue mb-3">
+                    <a href="index.html" class="hover:underline">HOME</a>
+                    <span class="text-gray-400">/</span>
+                    <span class="text-gray-600">ACCOMMODATIONS</span>
+                </div>
+                <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 tracking-tight mb-2">Accommodations in Arba Minch</h1>
+                <p class="text-sm sm:text-base text-gray-600 max-w-2xl mb-6">Browse verified hotels, eco-lodges, lakeside resorts, and welcoming guesthouses across Arba Minch and the Gamo highlands.</p>
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <a href="accommodations.html" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors bg-arba-blue text-white shadow-sm">All Accommodations</a>
+                    <a href="hotels.html" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors bg-white text-gray-700 border border-gray-200 hover:border-arba-blue">Hotels</a>
+                    <a href="lodges.html" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors bg-white text-gray-700 border border-gray-200 hover:border-arba-blue">Lodges</a>
+                    <a href="resorts.html" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors bg-white text-gray-700 border border-gray-200 hover:border-arba-blue">Resorts</a>
+                    <a href="guesthouses.html" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors bg-white text-gray-700 border border-gray-200 hover:border-arba-blue">Guesthouses</a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 py-12">
+            <div class="flex items-center justify-between mb-6">
+                <p class="text-sm text-gray-600 font-medium">Showing 22 properties</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <a href="daros-hotel.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80" alt="Daros Hotel" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Hotel</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 18</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Daros Hotel</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Sikela, Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Daros Hotel offers clean, modern rooms in the heart of Sikela with easy access to Arba Minch markets, local dining, and transport hubs.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">On-site Restaurant</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">24-Hour Front Desk</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$45 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="saro-hotel.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1000&q=80" alt="Saro Hotel" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Hotel</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 16</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Saro Hotel</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Secha, Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Located near the Secha ridge, Saro Hotel features comfortable guest rooms, a terrace lounge, and warm Ethiopian hospitality.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Terrace Lounge</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Breakfast Included</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$48 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="mamush-hotel.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=1000&q=80" alt="Mamush Hotel" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Hotel</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 14</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Mamush Hotel</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Sikela Center, Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Mamush Hotel provides welcoming accommodation, traditional and international cuisine, and convenient proximity to Forty Springs.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Traditional Restaurant</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">24-Hour Security</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$42 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="wubete-hotel.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1000&q=80" alt="Wubete Hotel" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Hotel</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 28</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Wubete Hotel</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Sikela Center, Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Wubete Hotel blends contemporary interior elegance with authentic Gamo hospitality, featuring a spacious marble lobby, tranquil courtyard fountain, shaded garden dining, and well-appointed suites in central Arba Minch.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free High-Speed Wi-Fi</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Courtyard Restaurant &amp; Café</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">24-Hour Front Desk</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$65 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="derik-hotel.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1000&q=80" alt="Derik Hotel" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Hotel</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 15</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Derik Hotel</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Arba Minch Town</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Derik Hotel features bright, spacious rooms, attentive service, and an inviting dining room serving fresh local Rift Valley dishes.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Restaurant &amp; Bar</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Parking</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$50 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="anjonus-hotel.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=80" alt="Anjonus Hotel" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Hotel</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 17</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Anjonus Hotel</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Secha, Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Set in the breezy Secha neighborhood, Anjonus Hotel offers quiet rooms, panoramic balcony views, and friendly local hospitality.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Balcony Views</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Breakfast Included</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$52 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="lanbadina-hotel.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=1000&q=80" alt="Lanbadina Hotel" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Hotel</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 15</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Lanbadina Hotel</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Lanbadina Hotel combines cozy rooms, a lush outdoor café terrace, and easy access to Nechisar National Park excursions.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Outdoor Café</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Parking</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$46 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="paradise-lodge.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1587061949409-02df41d5e562?auto=format&fit=crop&w=1000&q=80" alt="Paradise Lodge" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Lodge</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 34</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Paradise Lodge</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Secha Ridge, Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Perched dramatically above the Bridge of God between Lake Abaya and Lake Chamo, Paradise Lodge features traditional Gamo-inspired bungalows, an infinity pool, and sweeping Rift Valley panoramas.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Panoramic Lake Views</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Infinity Pool</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Traditional Bungalows</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$120 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="mora-heights-lodge.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=1000&q=80" alt="Mora Heights Lodge" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Lodge</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 24</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Mora Heights Lodge</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Highland Escarpment, Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Set high along the escarpment overlooking the twin lakes and Nechisar savannah, Mora Heights Lodge offers serene stone-and-timber cottages and unforgettable sunrise vistas.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Twin-Lake Viewpoint</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Private Verandas</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Restaurant &amp; Lounge</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$110 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="elim-lodge.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1000&q=80" alt="Elim Lodge" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Lodge</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 19</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Elim Lodge</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Surrounded by lush tropical gardens and mature acacia trees, Elim Lodge provides peaceful eco-friendly cottages ideal for nature lovers and birdwatchers.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Tropical Gardens</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Eco Cottages</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$85 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="adika-lodge.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80" alt="Adika Lodge" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Lodge</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 20</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Adika Lodge</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Adika Lodge blends tranquil garden suites with warm regional hospitality and convenient departure points for Lake Chamo boat excursions.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Garden Suites</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Restaurant &amp; Bar</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$90 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="haile-resort.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1000&q=80" alt="Haile Resort Arba Minch" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Resort</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 40</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Haile Resort Arba Minch</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Secha Panorama, Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Commanding sweeping views over Lake Abaya, Lake Chamo, and Nechisar National Park, Haile Resort Arba Minch offers luxury rooms, a cliffside swimming pool, spa facilities, and fine dining.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Cliffside Swimming Pool</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Full-Service Spa</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Panoramic Restaurant</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$145 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="lewi-resort.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80" alt="Lewi Resort" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Resort</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 26</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Lewi Resort</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Lewi Resort combines manicured tropical gardens, spacious family villas, wellness facilities, and authentic Ethiopian and continental dining.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Outdoor Pool</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Wellness &amp; Sauna</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Garden Villas</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$115 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="mora-heights-resort.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1000&q=80" alt="Mora Heights Resort" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Resort</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 25</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Mora Heights Resort</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Mora Ridge, Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Elevated above the Rift Valley floor, Mora Heights Resort offers deluxe suites, sunset viewing terraces, and curated regional tours.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Sunset Viewing Deck</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Swimming Pool</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Deluxe Suites</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$125 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="kuriftu-resort-spa.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=80" alt="Kuriftu Resort and Spa" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Resort</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 36</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Kuriftu Resort and Spa</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Arba Minch / Lake View</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Renowned for handcrafted stone-and-wood architecture, serene spa rituals, lakeside dining, and bespoke hospitality in southern Ethiopia.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Signature Spa</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Infinity Pool</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Lakefront Dining</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$160 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="jinka-resort.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1587061949409-02df41d5e562?auto=format&fit=crop&w=1000&q=80" alt="Jinka Resort" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Resort</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 22</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Jinka Resort</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Southern Omo Gateway</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">An ideal base for travelers continuing from Arba Minch into the Lower Omo Valley, featuring garden bungalows, cultural performances, and lush highland grounds.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Garden Bungalows</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Restaurant &amp; Bar</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$95 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="arbaminch-conference-resort.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1000&q=80" alt="Arba Minch Conference Resort" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Resort</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 24</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Arba Minch Conference Resort</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Designed for both leisure travelers and regional summits, offering modern auditoriums, landscaped gardens, swimming pool, and spacious executive rooms.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Convention Halls</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Swimming Pool</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Executive Suites</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$110 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="emerald-resort.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1000&q=80" alt="Emerald Resort" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Resort</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 27</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Emerald Resort</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Surrounded by lush emerald greenery near the groundwater forest, Emerald Resort delivers tranquil poolside relaxation, modern villas, and fresh farm-to-table cuisine.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Outdoor Pool</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Lush Forest Gardens</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Luxury Villas</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$130 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="heaven-guesthouse.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80" alt="Heaven Guesthouse" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Guesthouse</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 14</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Heaven Guesthouse</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Secha, Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Heaven Guesthouse offers spotless private rooms, a peaceful courtyard garden, and personalized assistance with local guides and transport.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Garden Courtyard</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Breakfast Available</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$30 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="rehoboth-guesthouse-pension.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1000&q=80" alt="Rehoboth Guest House And Pension" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Guesthouse</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 12</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Rehoboth Guest House And Pension</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Sikela, Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">A welcoming family-run guesthouse and pension providing comfortable, budget-friendly rooms and traditional Ethiopian coffee hospitality.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Traditional Coffee</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Private Bathrooms</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$28 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="mulu-view-guesthouse.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=1000&q=80" alt="Mulu View Guest House" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Guesthouse</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 16</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Mulu View Guest House</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Highland Overlook, Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">True to its name, Mulu View Guest House treats guests to wide views across Arba Minch and the Rift Valley lakes from a quiet hillside terrace.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Panoramic Terrace</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Breakfast Included</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$35 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+                <a href="saro-guesthouse.html" class="bg-white rounded-2xl overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1 group text-gray-900">
+                    <div>
+                        <div class="relative w-full h-56 bg-gray-100 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=1000&q=80" alt="Saro Guest House" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <span class="absolute top-3 left-3 bg-white/95 text-gray-900 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Guesthouse</span>
+                            <span class="absolute bottom-3 right-3 bg-black/75 text-white text-xs font-semibold px-2.5 py-1 rounded-md flex items-center gap-1.5"><i class="fa-regular fa-image"></i> 13</span>
+                        </div>
+                        <div class="p-5">
+                            <h2 class="text-lg font-bold text-gray-900 group-hover:text-arba-blue transition-colors mb-1.5">Saro Guest House</h2>
+                            <p class="text-xs text-gray-500 mb-3 flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-arba-blue"></i><span>Arba Minch</span></p>
+                            <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed mb-4">Saro Guest House features cozy, well-kept rooms, shaded outdoor seating, and warm hospitality just minutes from local restaurants and viewpoints.</p>
+                            <div class="flex flex-wrap gap-1.5"><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Free Wi-Fi</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Shaded Garden</span><span class="text-[11px] font-medium bg-gray-100 text-gray-700 px-2.5 py-1 rounded-md">Room Service</span></div>
+                        </div>
+                    </div>
+                    <div class="px-5 pb-5 pt-3 border-t border-gray-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block">From</span>
+                            <span class="text-base font-bold text-gray-900">$32 <span class="text-xs font-normal text-gray-500">/ night</span></span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 bg-arba-blue group-hover:bg-arba-blue-hover text-white text-xs font-semibold px-4 py-2 rounded-md transition-colors"><span>View Photos &amp; Details</span><i class="fa-solid fa-chevron-right text-[10px]"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <footer id="footer" class="bg-gamo-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 pt-16 pb-12">
+            <!-- Top Footer Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-14 border-b border-white/10">
+                <!-- Column 1: Brand & Contact Info -->
+                <div class="lg:col-span-4 space-y-5">
+                    <a href="index.html" class="inline-block">
+                        <span class="text-xl font-bold tracking-tight text-white">Gamo Zone Tourism Department</span>
+                    </a>
+
+                    <ul class="space-y-3 text-sm text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-gamo-green mt-1 w-4 text-center"></i>
+                            <span>Arba Minch, Ethiopia</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-phone text-gamo-green mt-1 w-4 text-center"></i>
+                            <span>+251 46 881 0123</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-envelope text-gamo-green mt-1 w-4 text-center"></i>
+                            <span>info@gamotourism.gov.et</span>
+                        </li>
+                    </ul>
+
+                    <!-- Social Media Icons -->
+                    <div class="flex items-center gap-4 pt-1 text-gray-300">
+                        <a  aria-label="Facebook" class="hover:text-gamo-green transition-colors">
+                            <i class="fa-brands fa-facebook-f text-base"></i>
+                        </a>
+                        <a  aria-label="Twitter" class="hover:text-gamo-green transition-colors">
+                            <i class="fa-brands fa-twitter text-base"></i>
+                        </a>
+                        <a  aria-label="Instagram" class="hover:text-gamo-green transition-colors">
+                            <i class="fa-brands fa-instagram text-base"></i>
+                        </a>
+                        <a  aria-label="YouTube" class="hover:text-gamo-green transition-colors">
+                            <i class="fa-brands fa-youtube text-base"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="lg:col-span-2 space-y-4">
+                    <h3 class="text-base font-bold text-white">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-300">
+                        <li><a href="index.html" class="hover:text-gamo-green transition-colors">Home</a></li>
+                        <li><a href="destinations.html" class="hover:text-gamo-green transition-colors">Destinations</a></li>
+                        <li><a href="culture.html" class="hover:text-gamo-green transition-colors">Culture</a></li>
+                        <li><a href="events.html" class="hover:text-gamo-green transition-colors">Events</a></li>
+                        <li><a href="accommodations.html" class="hover:text-gamo-green transition-colors">Accommodations</a></li>
+                        <li><a href="about.html" class="hover:text-gamo-green transition-colors">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Explore -->
+                <div class="lg:col-span-2 space-y-4">
+                    <h3 class="text-base font-bold text-white">Explore</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-300">
+                        <li><a href="destinations.html#dest-lake-chamo" class="hover:text-gamo-green transition-colors">Lake Chamo</a></li>
+                        <li><a href="destinations.html#dest-lake-abaya" class="hover:text-gamo-green transition-colors">Lake Abaya</a></li>
+                        <li><a href="destinations.html#dest-dorze-village" class="hover:text-gamo-green transition-colors">Dorze Village</a></li>
+                        <li><a href="destinations.html#dest-nechisar-park" class="hover:text-gamo-green transition-colors">Nechisar National Park</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Newsletter -->
+                <div class="lg:col-span-4 space-y-4">
+                    <h3 class="text-base font-bold text-white">Newsletter</h3>
+                    <p class="text-sm text-gray-300 leading-relaxed">
+                        Subscribe to receive updates on tourism news and events.
+                    </p>
+                    <input type="checkbox" id="newsletter-sub" class="sr-only">
+                    <div class="flex items-stretch w-full max-w-md">
+                        <input id="newsletterEmail" type="email" required placeholder="Your email address"
+                               class="w-full bg-white text-gray-900 placeholder-gray-400 text-sm px-4 py-3 rounded-l-md focus:outline-none">
+                        <label for="newsletter-sub" id="newsletterBtn"
+                               class="bg-gamo-green hover:bg-gamo-green-hover text-white font-semibold text-sm px-5 py-3 rounded-r-md transition-colors whitespace-nowrap cursor-pointer">Subscribe</label>
+                    </div>
+                    <p id="newsletterMessage" class="text-xs text-gamo-green">Thank you for subscribing to Gamo Zone tourism updates.</p>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright Bar -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+                <p>© 2025 Gamo Zone Tourism Department. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a  class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a  class="hover:text-white transition-colors">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

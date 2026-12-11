@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Gamo Zone Tourism Department</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="icon/favicon (7).ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased text-white bg-gray-900 overflow-x-hidden">
+
+    <header id="mainHeader" class="sticky top-0 z-40 w-full">
+        <nav id="mainNav" class="bg-arba-blue/80 backdrop-blur-md text-white shadow-md border-b border-white/15">
+            <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 py-3 flex flex-col lg:flex-row items-center justify-between gap-2 lg:gap-8">
+                
+                <a href="index.html" style="display:flex; flex-direction:row; align-items:center; gap:12px; text-decoration:none; color:#fff;">
+                    <img src="icon/logo-2.svg" alt="Arba Minch Tourism logo" style="width:52px; height:52px; flex-shrink:0; object-fit:contain;">
+                            <span style="display:flex; flex-direction:column; line-height:1.15; text-align:left;">
+                            <span style="font-size:1.5rem; font-weight:700;">Arba Minch</span>
+                            <span style="font-size:0.875rem; font-weight:400; opacity:.95;">Tourism Department</span>
+                    </span>
+                </a>
+
+
+                <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-xs font-semibold tracking-wider uppercase">
+                    <a href="index.html" id="nav-home" class="hover:text-gray-100 transition-opacity border-b-2 border-white py-1 ">HOME</a>
+                    <a href="destinations.html" id="nav-destinations" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1 ">DESTINATIONS</a>
+                    <a href="culture.html" id="nav-culture" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1 ">CULTURE</a>
+                    <a href="experience.html" id="nav-experience" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1">EXPERIENCE</a>
+                    <a href="about.html" id="nav-about" class="hover:text-gray-100 transition-opacity border-b-2 border-transparent hover:border-white py-1 ">ABOUT </a>
+                </div>
+            </div>
+            <div class="lg:hidden border-t border-white/20 px-4 py-2 flex flex-wrap justify-center gap-x-4 gap-y-1 text-[11px] font-medium"><a href="accommodations.html" class="hover:underline">All Accommodations</a><a href="hotels.html" class="hover:underline">Hotels</a><a href="lodges.html" class="hover:underline">Lodges</a><a href="resorts.html" class="hover:underline">Resorts</a><a href="guesthouses.html" class="hover:underline">Guesthouses</a></div>
+        </nav>
+    </header>
+
+    <div class="">
+        <!-- Hero Section -->
+        <main class="relative w-full min-h-[calc(100vh-72px)] flex items-center bg-cover bg-center bg-no-repeat"
+            style="background-image: url('/images/hero2.jpg');">
+
+            <!-- Subtle Scenic Overlay for Depth & Text Legibility -->
+            <div class="absolute inset-0 bg-gradient-to-r from-black/50 via-black/25 to-transparent pointer-events-none"></div>
+
+            <!-- Hero Content Container (Directly on Background Image) -->
+            <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 py-16 sm:py-24">
+                <div class="max-w-3xl">
+                    <h1 class="text-3xl sm:text-4xl md:text-[40px] font-semibold text-white leading-snug tracking-tight mb-4 drop-shadow-md">
+                        <strong>Arba Minch </strong> <br> The Land of Forty Springs
+                    </h1>
+
+                    <p class="text-base sm:text-lg md:text-[18px] text-white font-normal leading-relaxed mb-8 max-w-2xl drop-shadow">
+                        Discover the beauty of Arba Minch, home to stunning twin lakes, Forty Springs, and the rich cultural heritage of the Gamo people.
+                    </p>
+
+                    <!-- Call to Action Button (Navigates to Independent Destinations Page) -->
+                    <div>
+                        <a href="destinations.html" class="inline-flex items-center gap-3 bg-arba-blue hover:bg-arba-blue-hover text-white font-semibold text-xs sm:text-sm uppercase tracking-wider px-6 py-3.5 rounded shadow-md hover:shadow-lg transition-all duration-200 group">
+                            <span>EXPLORE ARBAMINCH</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Featured Destinations Section -->
+        <section id="destinations" class="bg-white text-gray-900 py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16">
+                <!-- Section Header -->
+                <div class="text-center max-w-2xl mx-auto mb-14">
+                    <h2 class="text-2xl sm:text-3xl font-bold tracking-wide uppercase text-gray-900 mb-3">
+                        FEATURED DESTINATIONS
+                    </h2>
+                    <p class="text-sm sm:text-base text-gray-600 mb-5">
+                        Discover the most remarkable places to visit in Arba Minch.
+                    </p>
+                    <div class="w-16 h-0.5 bg-gray-200 mx-auto rounded-full"></div>
+                </div>
+
+                <!-- Destinations Grid (Initial 3 visible; rest revealed via See All) -->
+                <input type="checkbox" id="toggleFeatured" class="sr-only">
+                <div id="featuredDestinationsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Card 1: Lake Chamo -->
+                    <article class="bg-white rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                        <div>
+                            <div class="w-full h-52 rounded-xl overflow-hidden mb-5 bg-gray-100">
+                                <img src="/images/chamo-lake-crocodiles2.jpg"
+                                    alt="Lake Chamo wildlife and lake view"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Lake Chamo</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Discover Lake Chamo’s beautiful scenery, rich wildlife, and famous crocodiles. Enjoy boat rides and explore its abundant fish and aquatic life.
+                            </p>
+                        </div>
+                        
+                    </article>
+
+                    <!-- Card 2: Lake Abaya -->
+                    <article class="bg-white rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                        <div>
+                            <div class="w-full h-52 rounded-xl overflow-hidden mb-5 bg-gray-100">
+                                <img src="/images/lake-abaya-attributed3.jpg"
+                                    alt="Lake Abaya red waters and acacia tree"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Lake Abaya</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Enjoy breathtaking views of Ethiopia’s largest lake, surrounded by beautiful landscapes and rich wildlife. Discover the peaceful beauty of Lake Abaya.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Card 3: Dorze Village -->
+                    <article class="bg-white rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                        <div>
+                            <div class="w-full h-52 rounded-xl overflow-hidden mb-5 bg-gray-100">
+                                <img src="/images/dorze-village.jpg"
+                                    alt="Dorze Village traditional culture and architecture"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Dorze Village</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Explore the unique bamboo houses, traditional weaving, and rich Gamo culture of Dorze Village. Experience its beautiful mountain scenery and fascinating traditions.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Card 4: Nechisar National Park -->
+                    <article class="extra-destination-card bg-white rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                        <div>
+                            <div class="w-full h-52 rounded-xl overflow-hidden mb-5 bg-gray-100">
+                                <img src="/images/Nech-Sar-National-Park.jpg"
+                                    alt="Nechisar National Park plains and wildlife"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Nechisar National Park</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Discover diverse wildlife, scenic landscapes, and beautiful natural habitats. Experience the breathtaking beauty of Nechisar National Park.
+                            </p>
+                        </div>
+                        
+                    </article>
+
+                    <!-- Card 5: Forty Springs -->
+                    <article class="extra-destination-card bg-white rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                        <div>
+                            <div class="w-full h-52 rounded-xl overflow-hidden mb-5 bg-gray-100">
+                                <img src="/images/forty-springs.jpg"
+                                    alt="Forty Springs lush groundwater forest"
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Forty Springs</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Explore refreshing natural springs, lush green surroundings, and peaceful scenery at the beautiful Forty Springs of Arba Minch.
+                            </p>
+                        </div>
+                        
+                    </article>
+
+                    <!-- Card 6: Omo Valley Tours -->
+                    <article class="extra-destination-card bg-white rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                        <div>
+                            <div class="w-full h-52 rounded-xl overflow-hidden mb-5 bg-gray-100">
+                                <img src="/images/omo-valley.jpg"
+                                     alt="Omo Valley cultural expedition"
+                                     class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Omo Valley Tours</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Discover diverse cultures, traditional lifestyles, and the rich heritage of the communities across the beautiful Omo Valley.
+                            </p>
+                        </div>
+                        
+                    </article>
+
+                    <!-- Card 7: God's Bridge -->
+                    <article class="extra-destination-card bg-white rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                        <div>
+                            <div class="w-full h-52 rounded-xl overflow-hidden mb-5 bg-gray-100">
+                                <img src="/images/Yegzer-dildiy.jpg"
+                                     alt="God's Bridge natural land ridge between lakes"
+                                     class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">God’s Bridge (Yegzer Dildy)</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Discover the stunning natural rock formations and breathtaking views of God's Bridge, a beautiful hidden gem near Arba Minch.
+                            </p>
+                        </div>
+                        
+                    </article>
+
+                    <!-- Card 8: Crocodile Ranch -->
+                    <article class="extra-destination-card bg-white rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 flex flex-col justify-between transition-transform duration-300 hover:-translate-y-1">
+                        <div>
+                            <div class="w-full h-52 rounded-xl overflow-hidden mb-5 bg-gray-100">
+                                <img src="/images/arbaminch-crocodile-ranch2.png"
+                                     alt="Arba Minch Crocodile Ranch"
+                                     class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Crocodile Ranch</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Discover fascinating crocodiles, learn about their natural habitat, and experience the unique wildlife of Lake Chamo’s Crocodile Market.
+                            </p>
+                        </div>
+                        
+                    </article>
+                </div>
+
+                <!-- See All Toggle Button -->
+                <div class="mt-12 text-center">
+                    <label for="toggleFeatured" id="toggleFeaturedDestinationsBtn" class="inline-flex items-center gap-2.5 bg-white hover:bg-gray-50 text-gray-900 font-semibold text-xs sm:text-sm uppercase tracking-wider px-7 py-3 rounded-md border border-gray-300 shadow-xs transition-all duration-200 cursor-pointer">
+                        <span class="see-all-text">See All</span><span class="see-less-text">Show Less</span>
+                        
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upcoming Events Banner Section (Matching Reference Collage Layout) -->
+        <section class="relative overflow-hidden bg-[#1e2920,] text-white py-20 sm:py-28">
+            <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-6 items-center">
+                    <!-- Left Column: Title & Subtitle -->
+                    <div class="lg:col-span-3 space-y-5">
+                        <h2 class="text-4xl sm:text-5xl font-serif font-normal leading-[1.12] text-white">
+                            Cultures and Events
+                        </h2>
+                        <p class="text-[11px] sm:text-xs font-mono uppercase tracking-[0.18em] text-white/75 leading-relaxed">
+                            JOIN US FOR TRADITIONS,<br>FESTIVALS, AND CULTURE
+                        </p>
+                    </div>
+
+                    <!-- Center Column: Staggered 5-Photo Collage with Translucent Sage Borders -->
+                    <div class="lg:col-span-6 relative h-[320px] sm:h-[370px] flex items-center justify-center">
+                        <!-- Photo 1 (Far Left Portrait) -->
+                        <div class="absolute left-[2%] sm:left-[4%] top-[18%] w-28 sm:w-36 h-44 sm:h-56 bg-[#59665a]/90 p-2 shadow-2xl transform -rotate-3 z-20 transition-transform duration-300 hover:scale-105 hover:z-40">
+                            <img src="/images/2house.jpg"
+                                alt="Traditional Gamo woman in striped woven attire"
+                                class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Photo 2 (Upper Left-Center Vertical Bamboo Craft) -->
+                        <div class="absolute left-[22%] sm:left-[24%] top-[4%] w-24 sm:w-28 h-36 sm:h-44 bg-[#59665a]/90 p-2 shadow-xl transform rotate-2 z-10 transition-transform duration-300 hover:scale-105 hover:z-40">
+                            <img src="/images/3town.jpg"
+                                alt="Dorze bamboo weaving craft"
+                                class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Photo 3 (Center Foreground Landscape Celebration) -->
+                        <div class="absolute left-[31%] sm:left-[33%] top-[34%] w-40 sm:w-52 h-28 sm:h-36 bg-[#59665a]/95 p-2 shadow-2xl transform -rotate-1 z-30 transition-transform duration-300 hover:scale-105 hover:z-40">
+                            <img src="/images/2town.jpg"
+                                alt="Meskel and Yoo Masqqala evening gathering"
+                                class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Photo 4 (Upper Right-Center White Attire Gathering) -->
+                        <div class="absolute right-[21%] sm:right-[23%] top-[10%] w-24 sm:w-28 h-28 sm:h-32 bg-[#59665a]/90 p-2 shadow-xl transform rotate-3 z-10 transition-transform duration-300 hover:scale-105 hover:z-40">
+                            <img src="/images/4town.jpg"
+                                alt="Community procession in traditional white shamma"
+                                class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Photo 5 (Far Right Landscape Music & Dance) -->
+                        <div class="absolute right-[1%] sm:right-[2%] top-[38%] w-36 sm:w-48 h-28 sm:h-36 bg-[#59665a]/90 p-2 shadow-2xl transform -rotate-2 z-20 transition-transform duration-300 hover:scale-105 hover:z-40">
+                            <img src="/images/5town.jpg"
+                                alt="Traditional musicians and dancers in ceremonial dress"
+                                class="w-full h-full object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Right Column: VIEW CALENDAR CTA -->
+                    <div class="lg:col-span-3 flex lg:justify-end">
+                        <a href="culture.html"
+                            class="inline-flex items-center gap-4 border border-white/45 hover:border-white hover:bg-white/10 text-white font-mono text-xs uppercase tracking-[0.2em] px-6 py-4 transition-all duration-200 group">
+                            <span>VIEW ALL</span>
+                            <span class="w-6 h-px bg-white/80 transition-all duration-200 group-hover:w-9"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    
+
+    <footer id="footer" class="bg-gamo-dark { background-color: #14532d; }">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 pt-16 pb-12">
+            <!-- Top Footer Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-14 border-b border-white/10">
+                <!-- Column 1: Brand & Contact Info -->
+                <div class="lg:col-span-4 space-y-5">
+                    <a href="index.html" class="inline-block">
+                        <span class="text-xl font-bold tracking-tight text-white">Explore Arba Minch</span>
+                    </a>
+
+                    <ul class="space-y-3 text-sm text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <span>Arba Minch, Ethiopia</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            
+                            <span>+251 46 881 0123</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            
+                            <span>info@gamotourism.gov.et</span>
+                        </li>
+                    </ul>
+
+                   
+                    
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="lg:col-span-2 space-y-4">
+                    <h3 class="text-base font-bold text-white">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-300">
+                        <li><a href="index.html" class="hover:text-gamo transition-colors">Home</a></li>
+                        <li><a href="destinations.html" class="hover:text-gamo transition-colors">Destinations</a></li>
+                        <li><a href="culture.html" class="hover:text-gamo transition-colors">Culture</a></li>
+                        <li><a href="experience.html" class="hover:text-gamo transition-colors">Experience</a></li>
+                        <li><a href="about.html" class="hover:text-gamo transition-colors">About </a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Explore -->
+                <div class="lg:col-span-2 space-y-4">
+                    <h3 class="text-base font-bold text-white">Explore</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-300">
+                        <li><a href="destinations.html#dest-lake-chamo" class="hover:text-gamo transition-colors">Lake Chamo</a></li>
+                        <li><a href="destinations.html#dest-lake-abaya" class="hover:text-gamo transition-colors">Lake Abaya</a></li>
+                        <li><a href="destinations.html#dest-dorze-village" class="hover:text-gamo transition-colors">Dorze Village</a></li>
+                        <li><a href="destinations.html#dest-nechisar-park" class="hover:text-gamo transition-colors">Nechisar National Park</a></li>
+                    </ul>
+                </div>
+
+            
+                
+            </div>
+
+            <!-- Bottom Copyright Bar -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+                <p>© 2026 Explore Arba Minch. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a  class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a  class="hover:text-white transition-colors">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
